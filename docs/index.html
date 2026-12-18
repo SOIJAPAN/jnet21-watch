@@ -96,7 +96,7 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="logo">支援情報モニター｜補助金・助成金・融資</div>
-    <div class="sync">LAST SYNC 2026-12-18 15:02 JST</div>
+    <div class="sync">LAST SYNC 2026-12-18 19:15 JST</div>
   </div>
 </header>
 
@@ -111,22 +111,73 @@
   <div class="kpis" id="kpis">
     <div class="kpi active" data-filter="all" style="--rc:var(--ink)">
       <div class="label">本日の新着 12/18（金）</div>
-      <div class="num">0<small> 件</small></div>
+      <div class="num">6<small> 件</small></div>
     </div>
     <div class="kpi" data-filter="全国" style="--rc:#17425F">
               <div class="label">全国</div><div class="num">0</div></div><div class="kpi" data-filter="愛知県" style="--rc:#B4452C">
               <div class="label">愛知</div><div class="num">0</div></div><div class="kpi" data-filter="岐阜県" style="--rc:#4A6B3A">
               <div class="label">岐阜</div><div class="num">0</div></div><div class="kpi" data-filter="静岡県" style="--rc:#2E6E8E">
-              <div class="label">静岡</div><div class="num">0</div></div><div class="kpi" data-filter="三重県" style="--rc:#7A5C99">
+              <div class="label">静岡</div><div class="num">6</div></div><div class="kpi" data-filter="三重県" style="--rc:#7A5C99">
               <div class="label">三重</div><div class="num">0</div></div>
   </div>
 
   <div class="panel">
     <div class="panel-head">
-      <h2>本日の新着トピック</h2><span class="badge-new">NEW 0</span>
+      <h2>本日の新着トピック</h2><span class="badge-new">NEW 6</span>
       <input class="search" id="searchBox" type="search" placeholder="キーワード検索…">
     </div>
-    <p class="empty">本日の対象地域の新着はありませんでした。</p>
+    
+    <table>
+      <thead><tr><th>地域</th><th>種別</th><th>案件名</th><th>締切まで</th></tr></thead>
+      <tbody id="todayBody">
+        <tr data-region="静岡県">
+          <td><span class="r-tag" style="--rc:#2E6E8E">静岡</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198686.html">【伊豆の国市】補助金・助成金：「伊豆の国市温泉旅館オフィス化事業費補助金」</a>
+            <span class="t-org">伊豆の国市｜県が実施する伊豆ヘルスケア温泉イノベーションプロジェクトの「温泉旅館オフィス入居促進事業」において、先進的な取組を行う者…　<a class="mini-src" href="https://www.city.izunokuni.shizuoka.jp/kikaku/kigyoyuchi/icoi-project.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell"><span class="dl none">—</span><span class="dl-date">期日は詳細参照</span></td>
+        </tr>
+
+        <tr data-region="静岡県">
+          <td><span class="r-tag" style="--rc:#2E6E8E">静岡</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198679.html">【浜松市】補助金・助成金：「浜松市外国⼈材雇⽤事業所⽀援事業費補助⾦」</a>
+            <span class="t-org">浜松市｜浜松市は、事業所が負担する⾼度外国⼈材や介護⼈材に対する住居確保や日本で働くにあたって必要な日本の雇用慣習などの研修に要…　<a class="mini-src" href="https://www.city.hamamatsu.shizuoka.jp/kokusai/tabunka/office_hojokin.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell" title="申請期限："><span class="dl none">期日あり</span><span class="dl-date">申請期限：</span></td>
+        </tr>
+
+        <tr data-region="静岡県">
+          <td><span class="r-tag" style="--rc:#2E6E8E">静岡</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198685.html">【熱海市】補助金・助成金：【令和8年度受付開始】熱海市中小企業等奨学金返還支援補助金</a>
+            <span class="t-org">熱海市｜熱海市では、中小企業等の人材確保を図るため、従業員に対し奨学金返還支援を行う中小企業等に対して、予算の範囲内において補助…　<a class="mini-src" href="https://www.city.atami.lg.jp/jigyosha/kigyoshien/1017444.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell" title="申請期限：令和9年1月29日"><span class="dl soon">残り 42日</span><span class="dl-date">〜 R9.1.29</span></td>
+        </tr>
+
+        <tr data-region="静岡県">
+          <td><span class="r-tag" style="--rc:#2E6E8E">静岡</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198681.html">【長泉町】補助金・助成金：「中小企業者省エネルギー設備導入事業費補助金」</a>
+            <span class="t-org">長泉町｜長泉町では、二酸化炭素排出抑制のため、省エネルギー設備を導入した中小企業者に補助金を交付してします。　<a class="mini-src" href="https://www.town.nagaizumi.lg.jp/life_procedure/environment/1/10053.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell"><span class="dl none">—</span><span class="dl-date">期日は詳細参照</span></td>
+        </tr>
+
+        <tr data-region="静岡県">
+          <td><span class="r-tag" style="--rc:#2E6E8E">静岡</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198687.html">【静岡県】補助金・助成金：「観光地域高付加価値化整備事業費補助金」</a>
+            <span class="t-org">静岡県｜付加価値の高い滞在環境を実現し、滞在の長期化や消費の増加、地域の観光産業の活性化・基幹産業化を図るため、市町や観光関係団…　<a class="mini-src" href="https://www.pref.shizuoka.jp/kankosports/kanko/kankoseisaku/1082928.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell"><span class="dl none">—</span><span class="dl-date">期日は詳細参照</span></td>
+        </tr>
+
+        <tr data-region="静岡県">
+          <td><span class="r-tag" style="--rc:#2E6E8E">静岡</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198730.html">補助金・助成金：「島田グルメ開発支援事業費補助金（2026年4月開始）」</a>
+            <span class="t-org">一般社団法人島田市観光協会｜グルメメニュー開発を新たに行う事業者に対して、その開発、商品化及びPRに要する費用の一部を補助することにより、島田市なら…　<a class="mini-src" href="https://shimada-ta.jp/bussiness/subsidy-info/hojokin_gourmet/" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell"><span class="dl none">—</span><span class="dl-date">期日は詳細参照</span></td>
+        </tr></tbody>
+    </table>
   </div>
 
   <div class="panel">
@@ -414,7 +465,7 @@
 
   // 死活監視：最終更新から27時間を超えていたら警告バナーを表示
   (function() {
-    const lastSync = new Date('2026-12-18T15:02:44+09:00');
+    const lastSync = new Date('2026-12-18T19:15:20+09:00');
     const hours = (Date.now() - lastSync.getTime()) / 3600000;
     if (hours > 27) {
       document.getElementById('staleHours').textContent = Math.floor(hours);
