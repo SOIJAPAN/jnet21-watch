@@ -96,7 +96,7 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="logo">支援情報モニター｜補助金・助成金・融資</div>
-    <div class="sync">LAST SYNC 2026-12-22 16:11 JST</div>
+    <div class="sync">LAST SYNC 2026-12-22 19:57 JST</div>
   </div>
 </header>
 
@@ -111,11 +111,11 @@
   <div class="kpis" id="kpis">
     <div class="kpi active" data-filter="all" style="--rc:var(--ink)">
       <div class="label">本日の新着 12/22（火）</div>
-      <div class="num">0<small> 件</small></div>
+      <div class="num">3<small> 件</small></div>
     </div>
     <div class="kpi" data-filter="全国" style="--rc:#17425F">
-              <div class="label">全国</div><div class="num">0</div></div><div class="kpi" data-filter="愛知県" style="--rc:#B4452C">
-              <div class="label">愛知</div><div class="num">0</div></div><div class="kpi" data-filter="岐阜県" style="--rc:#4A6B3A">
+              <div class="label">全国</div><div class="num">1</div></div><div class="kpi" data-filter="愛知県" style="--rc:#B4452C">
+              <div class="label">愛知</div><div class="num">2</div></div><div class="kpi" data-filter="岐阜県" style="--rc:#4A6B3A">
               <div class="label">岐阜</div><div class="num">0</div></div><div class="kpi" data-filter="静岡県" style="--rc:#2E6E8E">
               <div class="label">静岡</div><div class="num">0</div></div><div class="kpi" data-filter="三重県" style="--rc:#7A5C99">
               <div class="label">三重</div><div class="num">0</div></div>
@@ -123,10 +123,37 @@
 
   <div class="panel">
     <div class="panel-head">
-      <h2>本日の新着トピック</h2><span class="badge-new">NEW 0</span>
+      <h2>本日の新着トピック</h2><span class="badge-new">NEW 3</span>
       <input class="search" id="searchBox" type="search" placeholder="キーワード検索…">
     </div>
-    <p class="empty">本日の対象地域の新着はありませんでした。</p>
+    
+    <table>
+      <thead><tr><th>地域</th><th>種別</th><th>案件名</th><th>締切まで</th></tr></thead>
+      <tbody id="todayBody">
+        <tr data-region="全国">
+          <td><span class="r-tag" style="--rc:#17425F">全国</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198835.html">補助金・助成金：「持続的生産強化緊急対策（令和8年熊本地震対応産地緊急支援事業）に係る公募（第3回）について」</a>
+            <span class="t-org">農林水産省｜持続的生産強化緊急対策（令和8年熊本地震対応産地緊急支援事業）について、事業実施主体を公募します。 本事業の実施を希望さ…　<a class="mini-src" href="https://www.maff.go.jp/j/supply/hozyo/nousan/261221_111_1.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell"><span class="dl none">—</span><span class="dl-date">期日は詳細参照</span></td>
+        </tr>
+
+        <tr data-region="愛知県">
+          <td><span class="r-tag" style="--rc:#B4452C">愛知</span></td>
+          <td><span class="k-tag" style="background:#F3EDE2; color:#6B5233;">融資・貸付</span></td>
+          <td class="t-title"><a href="articles/198871.html">【愛知県】融資・貸付：「鳥インフルエンザの「つなぎ融資」について」</a>
+            <span class="t-org">愛知県｜令和8年11月に豊橋市で発生した高病原性鳥インフルエンザにより、発生農場を除く周辺区域において、搬出・移動制限などの被害…　<a class="mini-src" href="https://www.pref.aichi.jp/soshiki/nogyo-keiei/tunagi.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell"><span class="dl none">—</span><span class="dl-date">期日は詳細参照</span></td>
+        </tr>
+
+        <tr data-region="愛知県">
+          <td><span class="r-tag" style="--rc:#B4452C">愛知</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198878.html">【愛知県】補助金・助成金：「ロボット導入検証補助金」の公募について</a>
+            <span class="t-org">愛知県｜愛知県では、県内事業者によるロボット導入を促進するため、新たに「ロボット導入検証補助金」を創設しました。 この補助金は、…　<a class="mini-src" href="https://www.pref.aichi.jp/press-release/kanzei-portal/27sanrobo-robohojotrialopen2027.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell" title="募集期間：2027年1月5日（火曜日）から2月18日（木曜日）午後5時30分まで（必着）"><span class="dl safe">残り 58日</span><span class="dl-date">R9.1.5 〜 R9.2.18</span></td>
+        </tr></tbody>
+    </table>
   </div>
 
   <div class="panel">
@@ -510,7 +537,7 @@
 
   // 死活監視：最終更新から27時間を超えていたら警告バナーを表示
   (function() {
-    const lastSync = new Date('2026-12-22T16:11:27+09:00');
+    const lastSync = new Date('2026-12-22T19:57:05+09:00');
     const hours = (Date.now() - lastSync.getTime()) / 3600000;
     if (hours > 27) {
       document.getElementById('staleHours').textContent = Math.floor(hours);
