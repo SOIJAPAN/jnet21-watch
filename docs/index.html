@@ -96,7 +96,7 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="logo">支援情報モニター｜補助金・助成金・融資</div>
-    <div class="sync">LAST SYNC 2026-12-23 15:46 JST</div>
+    <div class="sync">LAST SYNC 2026-12-23 20:05 JST</div>
   </div>
 </header>
 
@@ -111,10 +111,10 @@
   <div class="kpis" id="kpis">
     <div class="kpi active" data-filter="all" style="--rc:var(--ink)">
       <div class="label">本日の新着 12/23（水）</div>
-      <div class="num">0<small> 件</small></div>
+      <div class="num">1<small> 件</small></div>
     </div>
     <div class="kpi" data-filter="全国" style="--rc:#17425F">
-              <div class="label">全国</div><div class="num">0</div></div><div class="kpi" data-filter="愛知県" style="--rc:#B4452C">
+              <div class="label">全国</div><div class="num">1</div></div><div class="kpi" data-filter="愛知県" style="--rc:#B4452C">
               <div class="label">愛知</div><div class="num">0</div></div><div class="kpi" data-filter="岐阜県" style="--rc:#4A6B3A">
               <div class="label">岐阜</div><div class="num">0</div></div><div class="kpi" data-filter="静岡県" style="--rc:#2E6E8E">
               <div class="label">静岡</div><div class="num">0</div></div><div class="kpi" data-filter="三重県" style="--rc:#7A5C99">
@@ -123,10 +123,21 @@
 
   <div class="panel">
     <div class="panel-head">
-      <h2>本日の新着トピック</h2><span class="badge-new">NEW 0</span>
+      <h2>本日の新着トピック</h2><span class="badge-new">NEW 1</span>
       <input class="search" id="searchBox" type="search" placeholder="キーワード検索…">
     </div>
-    <p class="empty">本日の対象地域の新着はありませんでした。</p>
+    
+    <table>
+      <thead><tr><th>地域</th><th>種別</th><th>案件名</th><th>締切まで</th></tr></thead>
+      <tbody id="todayBody">
+        <tr data-region="全国">
+          <td><span class="r-tag" style="--rc:#17425F">全国</span></td>
+          <td><span class="k-tag">補助金・助成金</span></td>
+          <td class="t-title"><a href="articles/198959.html">補助金・助成金：「革新的なサイバーセキュリティ技術を開拓するコンテスト「NEDO Challenge, Cybersecurity Innovation」の公募を開始しました―AI時代の安心・安全を支える次世代のサイバーセキュリティソリューションを募集―」</a>
+            <span class="t-org">国立研究開発法人新エネルギー・産業技術総合開発機構｜NEDOは技術課題や社会課題の解決に資する多様なシーズ・解決策をコンテスト形式による懸賞金型の研究開発方式を通じて募る、…　<a class="mini-src" href="https://www.nedo.go.jp/news/press/AA5_101994.html" target="_blank" rel="noopener">公式↗</a></span></td>
+          <td class="dcell" title="募集期間：2026年12月22日（火）～2027年3月31日（水）"><span class="dl safe">残り 98日</span><span class="dl-date">R8.12.22 〜 R9.3.31</span></td>
+        </tr></tbody>
+    </table>
   </div>
 
   <div class="panel">
@@ -526,7 +537,7 @@
 
   // 死活監視：最終更新から27時間を超えていたら警告バナーを表示
   (function() {
-    const lastSync = new Date('2026-12-23T15:46:18+09:00');
+    const lastSync = new Date('2026-12-23T20:05:54+09:00');
     const hours = (Date.now() - lastSync.getTime()) / 3600000;
     if (hours > 27) {
       document.getElementById('staleHours').textContent = Math.floor(hours);
